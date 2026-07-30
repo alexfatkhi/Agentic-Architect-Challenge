@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+logs/
+
+# Note: .env is intentionally included so the reviewer can run it directly.

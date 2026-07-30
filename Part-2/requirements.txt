@@ -1,0 +1,10 @@
+# Dependencies for Problematic.py & Fixed.py
+# Install: pip install -r requirements.txt
+
+requests>=2.32.5        # HTTP: scraping + calling the Kimi (Moonshot) API directly
+python-dotenv>=1.2.1    # load KIMI_API_KEY from the .env file
+beautifulsoup4>=4.15.0  # HTML parsing (fallback content extraction)
+trafilatura>=2.0.0      # clean article-content extraction (primary path)
+
+# Testing (optional, to run test_fixed.py)
+pytest>=8.0.0

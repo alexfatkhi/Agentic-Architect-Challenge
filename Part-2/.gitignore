@@ -1,0 +1,10 @@
+# Note: .env is INTENTIONALLY committed to make evaluation easier (see README).
+# Normally a secret file like .env MUST NOT be committed; the line below is
+# deliberately disabled for this submission.
+# .env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DocChat JS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Document panel: FILE UPLOAD only (PDF / TXT / DOCX) -->
+    <aside class="sidebar">
+      <h2>Document</h2>
+      <p class="hint">Upload a file as the source for the agent's answers.</p>
+
+      <label class="upload-btn" for="fileInput">Choose file (PDF, TXT, DOCX)</label>
+      <input type="file" id="fileInput" accept=".pdf,.txt,.md,.docx" hidden />
+
+      <div id="docStatus" class="doc-status empty">No document yet.</div>
+
+      <button id="resetBtn" class="ghost">Reset conversation</button>
+      <p class="foot">LLM: Kimi (Moonshot) · tool: automatic calculator</p>
+    </aside>
+
+    <!-- Chat area -->
+    <main class="chat">
+      <header class="head">
+        <div class="dot"></div>
+        <div>
+          <strong>DocChat</strong>
+          <span>document Q&amp;A · has memory · can do math on its own</span>
+        </div>
+      </header>
+
+      <div id="messages" class="messages"></div>
+
+      <form id="form" class="composer">
+        <input id="input" autocomplete="off" placeholder="Ask something about the document…" />
+        <button id="send" type="submit">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
