@@ -9,6 +9,26 @@ LLM: **Kimi (Moonshot AI)** called via the `openai` SDK (OpenAI-compatible forma
 
 ---
 
+## Screenshots
+
+**Main UI** — sidebar to upload the document, chat area on the right.
+
+![Main UI](pic/ui.png)
+
+**No document yet** — if you ask before uploading, the agent answers instantly (no LLM call) and asks you to upload a file first.
+
+![No document state](pic/no-document.png)
+
+**Answering from the document** — a normal question is answered straight from the uploaded document; no tool is used.
+
+![Answering a question](pic/answering-question.png)
+
+**Answering with the calculator tool** — for numeric questions the agent calls the calculator. A **🧮 Calculator** badge appears beside the answer, and the computation is shown below it.
+
+![Answering with the calculator](pic/answering-using-calculator.png)
+
+---
+
 ## How to run
 
 ### Mac / Linux
